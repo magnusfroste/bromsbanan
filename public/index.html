@@ -2,6 +2,8 @@
 <html lang="sv">
 <head>
 <meta charset="utf-8">
+<meta name="skolappar:version" content="2">
+<meta name="skolappar:updated" content="2026-12-02">
 <title>Bromsbanan – hur långt innan bilen stannar? åk 7–9</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Krafter, rörelse och trafiksäkerhet för åk 7–9: räkna ut bromssträckan på torr och blöt asfalt och se hur reaktionstiden förlänger stoppsträckan.">
@@ -14,7 +16,6 @@
 <body>
 <div id="startskarm">
   <div class="startinre">
-    <div id="startkotte" aria-hidden="true"></div>
     <h1>Bromsbanan</h1>
     <p class="starttext">En bil kör mot ett hinder. Välj hur långt den hinner innan den står stilla – på torr väg, på blöt väg och med en sekunds reaktionstid. Rätt svar ger en stjärna. Fel svar kostar inget: bilen bromsar ändå och du ser det rätta avståndet.</p>
     <button id="spela" class="play" type="button">Spela</button>
@@ -25,6 +26,7 @@
       <p>Appen tränar bromssträckans beroende av hastigheten och av friktionen: bromssträcka = v² / (2 · µ · g). Nivå 1 är torr asfalt (µ = 0,8), nivå 2 blöt asfalt (µ = 0,5) och nivå 3 lägger till en sekunds reaktionstid, så att eleven ser att stoppsträckan är reaktionssträcka plus bromssträcka. Skalan på vägen är alltid 0–100 meter, så avstånden går att jämföra mellan frågorna. Vid 50 km/h på torr väg blir det 14 + 12 = 26 meter, samma storleksordning som Trafikverkets tabell för stoppsträcka.</p>
       <p>Fakta: Trafikverket och NTF om stoppsträcka och reaktionstid; µ-värden för personbilsdäck på torr och blöt asfalt är typvärden ur läroböcker i fysik. Alla meningar skrivs och läses upp, så appen fungerar med ljudet avstängt.</p>
     </div>
+    <p class="version">Version 2 · uppdaterad 2026-12-02</p>
   </div>
 </div>
 
@@ -45,7 +47,6 @@
 
 <div id="ruta" hidden>
   <div class="ruteinre">
-    <div id="rutaKotte" aria-hidden="true"></div>
     <p id="rutaText"></p>
     <div id="rutaSiffra"></div>
     <button id="rutaKnapp" type="button" aria-label="Spela igen">↻</button>

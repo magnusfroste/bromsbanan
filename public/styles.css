@@ -42,8 +42,6 @@ body {
   padding: 16px 18px calc(18px + env(safe-area-inset-bottom));
 }
 .startinre { max-width: 680px; width: 100%; margin: auto; text-align: center; }
-#startkotte { width: 118px; height: 132px; margin: 0 auto 2px; }
-#startkotte svg { width: 100%; height: 100%; }
 h1 { font-size: 2rem; margin: 0 0 8px; letter-spacing: .2px; }
 .starttext { font-size: 1.06rem; line-height: 1.45; margin: 0 0 12px; }
 .starttext.liten { font-size: .9rem; opacity: .75; }
@@ -186,8 +184,6 @@ h1 { font-size: 2rem; margin: 0 0 8px; letter-spacing: .2px; }
   padding: 20px;
 }
 .ruteinre { text-align: center; max-width: 560px; }
-#rutaKotte { width: 120px; height: 134px; margin: 0 auto 6px; }
-#rutaKotte svg { width: 100%; height: 100%; }
 #rutaText { font-size: 1.2rem; line-height: 1.4; margin: 0 0 10px; }
 #rutaSiffra { font-size: 2.2rem; font-weight: 700; color: var(--guld); margin-bottom: 14px; }
 #rutaKnapp {
@@ -213,3 +209,8 @@ h1 { font-size: 2rem; margin: 0 0 8px; letter-spacing: .2px; }
   #val button.puls { animation: none; box-shadow: 0 0 0 4px rgba(31,111,178,.35); }
   .play:active { transform: none; }
 }
+/* the revision, small at the bottom of the start screen */
+.version{font-size:.8rem;opacity:.65;margin:.8rem 0 0;text-align:center}
+/* Kottens hörn: the 80 × 80 px top left are Skolappar's home button – keep them empty */
+#hud{padding-left:calc(92px + env(safe-area-inset-left))}
+#fragText{padding-left:calc(80px + env(safe-area-inset-left))}
